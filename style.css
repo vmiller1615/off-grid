@@ -1,0 +1,67 @@
+.container
+{
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(12, 50px);
+    grid-gap: 2px;
+}
+
+header
+{
+    background-color: #cfb991;
+    grid-column: 1/13;
+    grid-row: 1/3;
+    text-align: center;
+    align-content: center;
+    font-size: xx-large;
+    font-family: "Franklin Gothic";
+}
+
+/* Nav START */
+nav
+{
+    background-color: #333;
+    grid-column: 1/13;
+    grid-row: 3/4;
+    font-family: "Franklin Gothic";
+}
+
+ul li
+{
+    position: relative;
+    display: inline;
+    color: whitesmoke;
+    margin: 10px;
+    list-style: none;
+    text-align: center;
+    left: -20px;
+}
+
+a:link, a:visited, a:hover, a:active
+{
+    text-decoration: none;
+    color: white;
+}
+/* Nav END */
+
+
+article
+{
+    background-color: #c4bfc0;
+    grid-column: 1/7;
+    grid-row: 4/12;
+}
+
+
+
+footer
+{
+    font-size: large;
+    font-family: "Franklin Gothic";
+    background-color: #555960;
+    color: white;
+    grid-column: 1/13;
+    grid-row: 12/13;
+    text-align: center;
+    align-content: center;
+}
